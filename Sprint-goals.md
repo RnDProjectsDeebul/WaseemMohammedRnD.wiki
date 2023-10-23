@@ -4,3 +4,7 @@
      *  Accuracy
      *  Computational Efficiency
 * Convert ros1 codebase to ros2
+
+- [x] Task 1
+- [ ] Task 2
+- [ ] Task 3
